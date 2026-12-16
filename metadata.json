@@ -1,0 +1,6 @@
+{
+  "name": "EdAlerte",
+  "description": "Surveillance horaire automatique des changements d'emploi du temps sur EcoleDirecte avec alertes de dernière minute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

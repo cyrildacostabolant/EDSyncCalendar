@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EdAlerte</string>
+    <string name="nav_schedule">Emploi du temps</string>
+    <string name="nav_alerts">Alertes</string>
+    <string name="nav_settings">Surveillance</string>
+    <string name="notif_channel_changes_name">Changements d\'emploi du temps</string>
+    <string name="notif_channel_changes_desc">Alertes immédiates lors d\'un cours annulé, déplacé, ajouté ou modifié sur EcoleDirecte.</string>
+    <string name="notif_channel_status_name">État de la surveillance</string>
+    <string name="notif_channel_status_desc">Notifications système si une reconnexion ou vérification de sécurité est requise.</string>
+    <string name="widget_today_name">Emploi du temps du jour</string>
+    <string name="widget_today_description">Affiche les cours de la journée sur votre écran d\'accueil avec les annulations et modifications en direct.</string>
+</resources>
